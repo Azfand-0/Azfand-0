@@ -43,4 +43,13 @@
 
 <br/>
 
+<h2>Live Web Tools &amp; Calculators</h2>
 
+| Tool | Description |
+| :--- | :--- |
+| **[WattBench](https://wattbench.live)** | Real-world portable power station runtime, inverter efficiency, and appliance wattage calculator. |
+| **[FeeLedger](https://feeledger.blog)** | Side-by-side payment processor and marketplace fee calculator with reverse invoice math. |
+| **[TireSpec](https://tirespec.blog)** | Tire size geometry, sidewall clearance, and speedometer variance comparison engine. |
+| **[PayParity](https://payparity.blog)** | Salary purchasing power, after-tax take-home, and city-to-city relocation calculator. |
+| **[CaffClock](https://caffclock.blog)** | Caffeine half-life curve, sleep cutoff calculator, and jet lag timing scheduler. |
+| **[DriveCost](https://drivecost.live)** | 5-year EV vs. hybrid vs. gas total cost of ownership and state charging cost calculator. |
